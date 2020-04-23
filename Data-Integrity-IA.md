@@ -9,4 +9,16 @@ MATH:
 * **Check MATH 213 and 218 Antireqs for weird case**
 
 CO:
+* (MATH 106, MATH 114, MATH 115 with a grade of at least 70%) should have all 70 requirement
+* (AMATH/PMATH 331 or PMATH 351) should be "AMATH 331 or PMATH 331 or PMATH 351" rather than "PMATH 331 or PMATH 351"
+* **(CO 367 and one of CO 250, 352) or CO 255 should not be CO 367, CO 250 or CS 352 or CS 255**
+* CO 370 taken prior to winter 2004 translates to CO 370, CO 200
 
+PMATH:
+* **Check PMATH 320, 321 and 370**
+* (AMATH/PMATH 331 or MATH 247 or PMATH 333) becomes PMATH 331 again
+* PMATH 351 with a grade of at least of 60% has grade of 50
+* PMATH 399 taken Winter 2019 translates to PMATH 399, PMATH 201
+
+STAT:
+* 
