@@ -3,10 +3,10 @@ MATH:
 * "MATH 103 or 4U Calculus and Vectors" is only 103, when most students have taken 4U Calc and Vectors
 * "(MATH 116 or 117 or 127 with a grade of at least 70%)" should have _mingrade_ for each of these courses as 70, but our parsing chooses 50, 50, 70
 * "Level at least 2A Computer Engineering or Electrical Engineering students only." _studentsonly = Computer Engineering, Electrical Engineering_, but instead it has _Level at least 2A Computer Engineering, Electrical Engineering_
-* **Check prereqs for MATH 218, 237, it went over line limit**
+* Check prereqs for MATH 218, 237
 * "Only open to Science students in honours plans." not represented in the data
 * "Honours Mathematics or Mathematical Physics students." like text for students only not represented.
-* **Check MATH 213 and 218 Antireqs for weird case**
+* Check MATH 213 and 218 Antireqs
 
 CO:
 * (MATH 106, MATH 114, MATH 115 with a grade of at least 70%) should have all 70 requirement
@@ -15,7 +15,7 @@ CO:
 * CO 370 taken prior to winter 2004 translates to CO 370, CO 200
 
 PMATH:
-* **Check PMATH 320, 321 and 370**
+* Check PMATH 320, 321, 370
 * (AMATH/PMATH 331 or MATH 247 or PMATH 333) becomes PMATH 331 again
 * PMATH 351 with a grade of at least of 60% has grade of 50
 * PMATH 399 taken Winter 2019 translates to PMATH 399, PMATH 201
@@ -28,9 +28,12 @@ STAT:
 * **STAT 341 or (STAT 330 and 340) translates to STAT 341 or STAT 330, STAT 340**
 
 CS:
-* Check CS 335, 370, 371, 
-* "Antireq: BME 292/393, CS 241, 251, SYDE 192" becomes "BME 292, CS 241, ...", while ": SYDE 348/548" becomes "SYDE 348, SYDE 548"
+* Check CS 335, 370, 371
+* **"Antireq: BME 292/393, CS 241, 251, SYDE 192" becomes "BME 292, CS 241, ...", while ": SYDE 348/548" becomes "SYDE 348, SYDE 548"**
 
 GENE:
-* 
+* "Level at least 1B Chemical, Civil, Environmental, Geological, Management or Mechanical Engineering" only grabs level but not students only
+* "Level at least 1A Computer or Electrical Engineering or 2A Management Engineering" does not handle multiple year requirements
+
+CHEM:
 * 
