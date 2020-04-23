@@ -46,3 +46,26 @@ CHEM:
 * **"CHEM 392A" becomes "CHEM 392"**
 * **"CHEM 262, 266, NE 122/222" antireq becomes "CHEM 262, CHEM 266, NE 122" while "CHEM 264, 266, NE 122/222" becomes "CHEM 264, CHEM 266, NE 122, NE 222" as desired**
 * **"CHEM 494A/B" antireq becomes "CHEM 494A"**
+
+MGMT:
+* All good
+
+MSCI:
+* "Level at least 1A Management Engineering" has Management Engineering not been recognized
+* "Not open to students in the Faculty of Mathematics except for Software Engineering." not doing anything
+* Check MSCI 334, 431, 432, 446, 452, 454, 541, 551, 555, 
+* MSCI 442 is dumb
+* What is this, "Prereq: MSCI 332, 333, 431; 334 or 432"?
+* "Not open to Software Engineering students or Engineering students in the Software Engineering option. Not open to Management Engineering students." becomes "Management Engineering"
+
+PHYS:
+* "PHYS 111 (minimum grade 70%) or PHYS 115 or 121 or ECE 105." gives all 50
+* **"PHYS 132L" prereq becomes "PHYS 132"**
+* Check PHYS 233, 239, 334, 383
+* **"Prereq: ..., (MATH 227 or co-requisite: AMATH 231).", PHYS 242, similar for PHYS 359**
+* **"Prereq: PHYS 112 or 122 and two of PHYS 234, 242, 256, 275, 358, AMATH 271" how?**
+* "One of PHYS 122 (winter 2019 or later), 224, 242" becomes "PHYS 122 or PHYS 201, PHYS 224, PHYS 242"
+* **"One of ...; One of MATH 128, ...,(SYDE 111,112);One of ...;" Needs to be treated as "MATH 128 or ... or (SYDE 111, SYDE 112)"**
+* **"(PHYS 334 or AMATH 373); PHYS 363; (PHYS 364 and 365) or (AMATH 332, 351, 353)" similar as above**
+
+SYDE:
