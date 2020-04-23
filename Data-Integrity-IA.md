@@ -21,4 +21,16 @@ PMATH:
 * PMATH 399 taken Winter 2019 translates to PMATH 399, PMATH 201
 
 STAT:
+* **(One of MATH 128, 138, ...) & (One of STAT 220, ...) translates to MATH 128 or MATH 138 or ... or STAT 220 or ...**
+* ((One of MATH 116, 117, 137, 147) with a minimum grade of 80%) gives all grades of 50
+* Check STAT 230, 231, 316, 340
+* MATH 138/148 & STAT 230/240 chooses " or " instead of ", "
+* **STAT 341 or (STAT 330 and 340) translates to STAT 341 or STAT 330, STAT 340**
+
+CS:
+* Check CS 335, 370, 371, 
+* "Antireq: BME 292/393, CS 241, 251, SYDE 192" becomes "BME 292, CS 241, ...", while ": SYDE 348/548" becomes "SYDE 348, SYDE 548"
+
+GENE:
+* 
 * 
