@@ -36,4 +36,13 @@ GENE:
 * "Level at least 1A Computer or Electrical Engineering or 2A Management Engineering" does not handle multiple year requirements
 
 CHEM:
-* 
+* **"Prereq: CHEM 120L." becomes "CHEM 120"**
+* "Level 2A Honours Biochemistry, Chemistry or Medicinal Chemistry students only" outputs 1A
+* **"CHEM 120, 123 or CHEM 121, 125" needs to be "CHEM 120, CHEM 123" or "CHEM 121, CHEM 125"**
+* **"Prereq: CHEM 123 or CHEM 125" translates to "CHEM 123"**
+* "Not open to students in the Faculty of Mathematics" should have Mathematics as not open
+* "Honours Biochemistry, Chemistry or Medicinal Chemistry" should be recognized for students only
+* **"CHEM 254, one of CHEM 240, MATH 227, MATH 228" becomes "CHEM 254 or CHEM 240 or MATH 227 or MATH 228"**
+* **"CHEM 392A" becomes "CHEM 392"**
+* **"CHEM 262, 266, NE 122/222" antireq becomes "CHEM 262, CHEM 266, NE 122" while "CHEM 264, 266, NE 122/222" becomes "CHEM 264, CHEM 266, NE 122, NE 222" as desired**
+* **"CHEM 494A/B" antireq becomes "CHEM 494A"**
