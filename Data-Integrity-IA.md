@@ -69,3 +69,10 @@ PHYS:
 * **"(PHYS 334 or AMATH 373); PHYS 363; (PHYS 364 and 365) or (AMATH 332, 351, 353)" similar as above**
 
 SYDE:
+* **"Prereq: 1B Systems Design Engineering. Anitreq: BME 292L" is dumb case, we choose BME 292 as a prereq here**
+* "Level at least 3A Biomedical Engineering or Level at least 3B Systems Design Engineering" chooses 3A for all
+* "BME 213 or SYDE 212 (with minimum grade of 70%)" has 50 on both
+* **"3A Systems Design Engineering or (MATH 115 and MTE 202 and level at least 3A Mechatronics Engineering)" is dumb**
+* Check SYDE 542
+
+ECE:
