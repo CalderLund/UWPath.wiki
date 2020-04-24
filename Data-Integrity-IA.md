@@ -76,3 +76,13 @@ SYDE:
 * Check SYDE 542
 
 ECE:
+* "Level at least 1A Computer Engineering or Electrical Engineering." not recognizing Comp Eng and Elec Eng
+* "Computer and Electrical Engineering students" Not doing anything
+* "Prereq: 2A Electrical Engineering or Computer Engineering" not seeing 2A or ECE and CE
+* **"(ECE 140, 240; Level at least 2B Computer Engineering or Electrical Engineering) or (ECE 140, MATH 213; Level at least 3A Software Engineering)" need to handle this**
+* **"Prereq: (ECE 105, 106) or (PHYS 112 or 122); (ECE 205 or MATH 211) or ((MATH 227 or 237 or 247) and (MATH 228 or AMATH 250 or 251))." is not parsed properly at all**
+* **"Prereq: (One of PHYS 112, 122) or (ECE 105, 106); (One of MATH 108, 119, 128, 138, 148)." also bad**
+* **"Prereq: ECE 498A" seen as ECE 498**
+* **"Antireq: ... ECE/MTE 309 ..." seen as just MTE 309**
+
+HLTH:
