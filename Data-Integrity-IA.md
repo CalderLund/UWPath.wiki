@@ -92,3 +92,32 @@ HLTH:
 * **"HLTH 202 and Level at least 3A or 3A Nutrition Minor" needs to be dealt with like ECE cases**
 
 EMLS:
+* All good
+
+HRM:
+* **"Three of HRM 301, 303, 305, 307" becomes HRM 301, HRM 303, HRM 305, HRM 307**
+
+SE:
+* "Prereq: Software Engineering" has nothing
+* "CS 240, (CS 246 or 247);PD 10;" not picking up PD 10
+
+AFM:
+* "Prereq: First-year Accounting and Financial Management, Mathematics/Chartered Professional Accountancy, or Biotechnology/Chartered Accountancy students" translates to nothing
+* **"Prereq: AFM 101 or BUS 127W/227W." not W**
+* "Arts & Business, Environment & Business, Sci & Business, Hon Rec & Leisure Studies, Hon Rec & Business, Hon Biotechnology/Economics, Human Resources Management, or Management Studies stdnts." Seen as _Arts and Business_
+* "Prereq: AFM 100; second-year Accounting..." not seeing 2A as requirement
+* "Prereq: AFM 121; Level 2A or 3A; " why?
+* **"Prereq: (AFM 101, 102) or AFM 123; AFM 231/LS 283;" becomes AFM 101, AFM 102 or AFM 123, AFM 231 or LS 283**
+* Check antireq AFM 231
+* **"AFM 415 (LEC 001) taken fall 2017, fall 2018" becomes AFM 415, AFM 201, AFM 201 as antireq**
+* **"Antireq: AFM 431, PHIL 215/ARBUS202" becomes AFM 431, PHIL 215, PHIL 202**
+* "AFM 417 taken S14, S15, S16, W16" becomes AFM 415, AFM 201, AFM 201, AFM 201
+
+AMATH:
+* Check AMATH 242, 342
+* **"Prereq: MATH 136 or 146, 237 or 247, STAT 230or240 &(one of AFM 272/ACTSC 291,ACTSC 371,ECON 371,BUS 393W);" becomes MATH 136 or MATH 146 or MATH 237 or MATH 247 or ...**
+* **"...(one of AMATH 250 or 251, MATH 211/ECE 205,...)" has _AMATH 250 or AMATH 251 or MATH 211 or ..._**
+* "Third year standing in an Honours plan" not recognized
+* **"(AMATH/PMATH 332 or PMATH 352) and AMATH 351" becomes PMATH 332 or PMATH 352, AMATH 351**
+
+COMM:
