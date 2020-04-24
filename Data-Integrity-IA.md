@@ -86,3 +86,9 @@ ECE:
 * **"Antireq: ... ECE/MTE 309 ..." seen as just MTE 309**
 
 HLTH:
+* **"PSYCH 101/101R" becomes PSYCH 101 or PSYCH 101**
+* **"ISS/SDS 251R" seens as SDS 251**
+* "Level at least 2B Applied Health Sciences students or Honours Social Development Studies Social Policy Specialization students" only seeing 2B
+* **"HLTH 202 and Level at least 3A or 3A Nutrition Minor" needs to be dealt with like ECE cases**
+
+EMLS:
