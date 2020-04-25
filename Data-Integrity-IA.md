@@ -121,3 +121,54 @@ AMATH:
 * **"(AMATH/PMATH 332 or PMATH 352) and AMATH 351" becomes PMATH 332 or PMATH 352, AMATH 351**
 
 COMM:
+* "BUS 387W" becomes BUS 387
+
+MTHEL:
+* **"EMLS/ENGL 129R" seen as ENGL 129**
+* "At least 70% in one of EMLS 101R, 102R,..." only 70 for first course
+* "Actuarial Science or Statistics major students" not recognized
+* **"Cross-listed with ENGL 378" should imply antireq**
+
+ENGL:
+* Nothing appears in Data
+
+MTE:
+* "1A Mechatronics Engineering" only taking 1A
+* "2A Mechatronics Engineering" not choosing any term should be only 2A
+* "Cross-listed with ECE 309" should create an antireq
+* "[Note: Not open to students in Computer Engineering or Electrical Engineering. Offered: W, S]" does nothing
+* "Level at least 4A Mechatronics Engineering students only." becomes Level at least 4A Mechatronics Engineering
+
+ARBUS:
+* "Arts and Business students." not recognized
+* "Cross-listed with AFM 131" needs to be antireq
+* **"Antireq: ..., ARBUS 200 taken prior to fall 2013, ..." becomes ..., ARBUS 200, ARBUS 201, ...**
+* **"Antireq: ..., ECON/MGMT 344/ARBUS 302, ..." becomes MGMT 344, ARBUS 302**
+
+PHIL:
+* "Cross-listed with INDEV 300" should be antireq
+* "Not open to students in the Faculty of Mathematics" not recognized
+* **"One of PHIL 250A, 250B, ..." becomes PHIL 250, PHIL 250, ...**
+* **"PHIL/PSYCH 256" becomes PSYCH 256**
+* "Prereq: 0.50 units in PHIL" not handled
+* "Antireq: PHIL 371 taken winter 2014" becomes PHIL 371, PHIL 201
+
+VCULT:
+* "Cross-listed with FINE 102" should be antireq
+
+PSYCH:
+* "Cross-listed with PSYCH 101" should be antireq
+* "Honours Psychology students." not recognized
+* **"Prereq: PSYCH 211, 212/212R" becomes PSYCH 211, PSYCH 212 or PSYCH 212**
+* **"... and one of PSYCH 291 or Level at least 3A." is a tricky case**
+* "Psychology average at least 74%" requires a cumulative average
+* **"SDS/ISS 250R" becomes ISS 250**
+* "Prereq: 1.0 unit of PSYCH"
+* **"PSYCH 354/354R or (PSYCH 253/253R and SMF 306);" not handled properly**
+* **"Coreq: MATH 103 if no 4U Math." how to handle?**
+* "SOC/LS 280" becomes LS 280
+* "Antireq: PSYCH 363 (002) taken fall 2019" becomes PSYCH 363, PSYCH 201
+* **"Antireq: BUS 408W/498KW" becomes BUS 408W, BUS 498K**
+
+BIOL:
+* 
