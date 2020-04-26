@@ -61,9 +61,9 @@ MATH-Computer-Sci-Artificial-Intelligence-Spec:
 Human-Computer Interaction Specialization:
 -	“One of” not in <p>
 
-**Double Degree: **
+**Double Degree:**
 -	Can’t parse BUS courses yet due to Laurier 
-**CFM: **
+**CFM:**
 -	4 additional course is displayed as “4 of”
 
 
