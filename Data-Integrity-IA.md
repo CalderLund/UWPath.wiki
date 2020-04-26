@@ -171,4 +171,35 @@ PSYCH:
 * **"Antireq: BUS 408W/498KW" becomes BUS 408W, BUS 498K**
 
 BIOL:
-* 
+* **"Prereq: BIOL 140/240 and 140/240L" becomes _BIOL 140 or BIOL 240, BIOL 140 or BIOL 240_**
+* "Prereq: BIOL 140/240, 140L/240L, ..." also appears as it should be
+* "Prereq: BIOL 308 or 309 and CHEM 233 or 237; BIOL 308 or BIOL 309 and co-req CHEM 233 or CHEM 237 for Science and Business/Biotechnology Specialization or Honours Biotechnology/Economics or CS Honours Bioinformatics" is a weird case
+* "Prereq: BIOL 240L" becomes BIOL 240
+* **"Prereq: BIOL 239 & one of BIOL 266, ..." becomes _BIOL 239 or BIOL 266 or ..._**
+* "200-level STAT course" not recognized
+* "Cumulative Major Average at least 73%"
+* **BIOL 130L, 240L, 335L, 477L not recorded as a course in our db**
+* **All ending in L mistaken for course without L**
+* **"BIOL 441 prior to Spring 2015" becomes BIOL 441, BIOL 201**
+
+SPCOM:
+* "Cross-listed with ENGL 309G, GSJ 309, HIST 309" should be antireq
+* **"GENE 199 taken fall 2017 or fall 2018" same as above**
+* "Prereq: Computer, Electrical, and Management Engineering students." not recognized
+* **"EMLS 101R" becomes EMLS 101**
+* **"SPCOM 101 or for Mathematics students one of EMLS 101R, EMLS 102R, ..." has multiple requirements**
+* "Level at least 3A or Level at least 2A Philosophy majors"
+
+ACTSC:
+* **"and (STAT 220 with a grade of at least 70% or a corequisite of STAT 230 or 240)" needs to have optional coreqs**
+* **"Not open to students who have received credit for ACTSC 232." should be antireq not prereq**
+* "Cross-listed with AFM 272" should be antireq
+* **"Prereq: ACTSC 363, STAT 330, (one of STAT 331, 371, 373);" becomes ACTSC 363 or STAT 330 or STAT 331 or ...**
+* **"((STAT 330,333) or STAT 334)" needs options**
+* **"ACTSC 431 (taken in or before spring 2020)" becomes ACTSC 431, ACTSC 202**
+
+FINE:
+* Nothing appears in Data
+
+ECON:
+* Nothing appears in Data
