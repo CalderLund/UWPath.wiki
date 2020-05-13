@@ -34,6 +34,9 @@ Can't Parse "CO 430 to CO 487, excluding CO 480" (Now displays as CO 430-CO 487)
 **Mathematics Studies (Business Specialization):**
 - Extra line in the additional list (Mostly correct)
 
+**Statistics**
+- "One additional 400-level STAT course" can't be parse since it's under requirements
+
 Didn't parse Bachelor of Mathematics
 
 Should parse 300- 400- in "One of"
