@@ -1,3 +1,5 @@
+Updated 2020-05-13
+
 **Applied Math Plans (can't parse):**
 -Biology Specialization
 -Economic Specialization
@@ -14,7 +16,7 @@
 
 
 **CO/Joint CO:**
-Can't Parse "CO 430 to CO 487, excluding CO 480" 
+Can't Parse "CO 430 to CO 487, excluding CO 480" (Now displays as CO 430-CO 487)
 
 **Joint Pure Math:**
 -One of (additional PMATH course) off case
